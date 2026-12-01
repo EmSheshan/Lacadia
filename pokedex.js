@@ -98,7 +98,7 @@ export const pokedex = {
         eggGroups: ["Field"],
         kind: "Craven",
         description: ["This Pokemon's deadly toxins and ruthless personality has led people to believe it can kill with just one glare.",
-            "Despite it's fearsome reputation, it loves praise from others and will put itself in danger for approval."
+            "Despite its fearsome reputation, it loves praise from others and will put itself in danger for approval."
         ], "signatureMove": "Venom Spear"
     },
     purluxe: {
@@ -296,7 +296,7 @@ export const pokedex = {
         color: "Brown",
         eggGroups: ["Grass", "Mineral"],
         kind: "Coffee Bean",
-        description: ["Its nervous system fires at impossible speeds. It vibrates constantly, and this energy can be used to attack if need be.",
+        description: ["It has never slept. Scientists aren't sure it knows how.",
             "Its body crackles with electricity, charged by the natural compounds in its coffee-like seeds. Trainers who drink its brewed essence report feeling invincible for hours."
         ], "signatureMove": null
     },
@@ -589,7 +589,7 @@ export const pokedex = {
         color: "Green",
         eggGroups: ["Grass"],
         kind: "Citrus",
-        description: ["Its saliva pH shifts based on its diet, ranging from sticky adhesive to metal-melting acid.",
+        description: ["Its spit changes with its diet. Some days it's sticky as glue, other days it melts metal.",
             "They pretend to be regular berry trees, ambushing unsuspecting pokemon and melting them with their acidic saliva."
         ], "signatureMove": "Zest Spray"
     },
@@ -771,7 +771,7 @@ export const pokedex = {
         eggGroups: ["Water3"],
         kind: "Poison Snail",
         description: ["Their shells are fashioned out of ice, but they can use other items as well. Discarded pokemon fossils are a common substitute.",
-            "The tips of their tails house a stinger that can easily knock out much bigger pokemon, where they they drag their unconscious bodies into the frigid waters of the arctic to eat."
+            "The tips of their tails house a stinger that can easily knock out much bigger pokemon, where they drag their unconscious bodies into the frigid waters of the arctic to eat."
         ], "signatureMove": null
     },
     cryoconda: {
@@ -853,7 +853,7 @@ export const pokedex = {
         evos: ["Vladibolt"],
         eggGroups: ["Flying"],
         kind: "Taser",
-        description: ["Its skin is a specialized rubbery insulator. It can channel high-voltage currents without damaging its internal organs.",
+        description: ["It flings itself at foes like a living taser. The jolt is huge, but it leaves Battrey too tired to fly home.",
             "It acts as a living taser, flinging itself at foes to embed its metallic prongs. The discharge leaves it exhausted and vulnerable."
         ], "signatureMove": null
     },
@@ -869,7 +869,7 @@ export const pokedex = {
         color: "Black",
         eggGroups: ["Flying"],
         kind: "Shocker",
-        description: ["The fangs are actually conductive probes. It bites not to draw blood, but to siphon bio-electricity from its victims.",
+        description: ["Its fangs don't drink blood, they drink electricity. Towns near its roost have blackouts every night.",
             "The chamber on its back contains several chemicals that can react to create natural lightning. Once the chemicals are depleted, Vladibolt can no longer use its electrical powers."
         ], "signatureMove": null
     },
@@ -1099,7 +1099,7 @@ export const pokedex = {
         eggGroups: ["Amorphous"],
         kind: "De-rezzed",
         description: ["Its body is uniquely sensitive to electromagnetic waves. Over time, as these waves have gotten stronger, its appearance has changed more dramatically.",
-            "Logomorph's genetic pattern is oddly binary, meaning its possible to download one from the internet. It has become a symbol of certain notorious hacker group."
+            "Logomorph's genetic pattern is oddly binary, meaning it's possible to download one from the internet. It has become a symbol of a notorious hacker group."
         ], "signatureMove": null
     },
     ornidrone: {
@@ -1132,8 +1132,8 @@ export const pokedex = {
         evos: ["Gunraptor"],
         eggGroups: ["Mineral", "Flying"],
         kind: "Drone",
-        description: ["Aerodynamic plating allows it to break the sound barrier. It resembles a fighter jet more than a bird.",
-            "Rapid evolution in urban environments replaced its feathers with lightweight alloys to survive the modern world."
+        description: ["It flies faster than sound. The boom arrives a full second after it's gone.",
+            "City life replaced its feathers with metal, but it still preens them out of habit."
         ], "signatureMove": null
     },
     gunraptor: {
@@ -1148,7 +1148,7 @@ export const pokedex = {
         color: "Gray",
         eggGroups: ["Mineral", "Flying"],
         kind: "Mecha",
-        description: ["It has abandoned flapping entirely, using ionized plasma thrusters to maneuver. It can hover silently or accelerate instantly.",
+        description: ["It flies on silent plasma thrusters and can stop dead in midair.",
             "They are the star of a popular media franchise, Super Gunraptor G7, which includes anime, video games, and model kits."
         ], "signatureMove": null
     },
@@ -1165,8 +1165,8 @@ export const pokedex = {
         evos: ["Encephid"],
         eggGroups: ["Water2", "Amorphous"],
         kind: "Jelly",
-        description: ["It drifts aimlessly through the ocean. Recently, scientists have recorded faint brainwave activity—far stronger than any other invertebrate.",
-            "Though biologically simple, the strange stone inside it emits subtle psychic pulses that disrupt sonar equipment."
+        description: ["Everyone assumed it drifted with no thoughts at all, until scientists picked up brainwaves stronger than a human's.",
+            "The stone inside it scrambles sonar. Submarines that pass a swarm of Jellien get hopelessly lost."
         ], "signatureMove": null
     },
     encephid: {
@@ -1401,7 +1401,7 @@ export const pokedex = {
         eggGroups: ["Bug"],
         kind: "Big Mold",
         description: ["Shuckler can use the acids within its shell to melt down other pokemon's defenses to add to its own armor. They are quite aggressive now, even if their acid is pitifully weak.",
-            "Its shell is composed of many natural minerals that have been processed and polished to a fine sheen. Strength-wise, its tougher than most alloy steels.",
+            "Its shell is composed of many natural minerals that have been processed and polished to a fine sheen. Strength-wise, it's tougher than most alloy steels.",
         ], "signatureMove": "Shuck"
     },
     smeltmor: {
@@ -1597,7 +1597,7 @@ export const pokedex = {
         color: "Purple",
         eggGroups: ["Amorphous"],
         kind: "Impossible",
-        description: ["Sascrypt's face is false, and it instead sees with the red growths on the end of its arms. ",
+        description: ["Saskrypt's face is false, and it instead sees with the red growths on the end of its arms. ",
             "Its footprints leave an invisible poison that should be avoided at all costs. Cameras that attempt to photograph it instead only film strange white particles."
         ], "signatureMove": "Landscape of Thorns"
     },
@@ -1710,7 +1710,7 @@ export const pokedex = {
         eggGroups: ["Mineral"],
         kind: "Cyber",
         description: ["The technology embedded in its body is so sufficiently advanced, it would take humans 100 years of technological development to recreate it.",
-            "It fights with a dark determination. Its believed it came from the future to prevent a terrible cataclysm from occurring."
+            "It fights with a dark determination. It's believed it came from the future to prevent a terrible cataclysm from occurring."
         ], "signatureMove": "Rising Screamer"
     },
     sacrabellhymn: {
