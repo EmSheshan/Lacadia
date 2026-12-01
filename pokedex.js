@@ -227,16 +227,16 @@ export const pokedex = {
         heightm: 0.3,
         weightkg: 10,
         color: "White",
-        evos: ["Aerin"],
+        evos: ["Stiltern"],
         eggGroups: ["Flying"],
         kind: "Heron",
-        description: ["Its downy coat is an insulator of unrivaled quality. Garments woven from shed Wittern feathers are sold as high-end luxury goods.",
-            "Its coloration allows to to hide better in snowy biomes as well as in water."
+        description: ["It's so fluffy that it bounces when it falls over. It falls over a lot.",
+            "Its down is warmer than any blanket. Rich people pay fortunes for coats made from the feathers it sheds."
         ], "signatureMove": null
     },
-    aerin: {
+    stiltern: {
         num: 2014,
-        name: "Aerin",
+        name: "Stiltern",
         types: ["Flying"],
         genderRatio: {M: 0.5, F: 0.5},
         baseStats: {hp: 63, atk: 98, def: 53, spa: 33, spd: 43, spe: 93},
@@ -247,8 +247,8 @@ export const pokedex = {
         evos: ["Zephyrin"],
         eggGroups: ["Flying"],
         kind: "Heron",
-        description: ["When hunting, Aerin spreads its wings to cast a perfect shadow, eliminating surface glare to spot fish deep below the water.",
-            "It has the ability to retract its neck by folding it into an S-shape. The neck is always retracted during flight."
+        description: ["It spreads its wings like a parasol to shade the water. Fish that swim into the shadow are never seen again.",
+            "It tucks its neck into an S-shape when it flies. Children who try to copy it usually end up with a sore neck."
         ], "signatureMove": null
     },
     zephyrin: {
@@ -263,8 +263,8 @@ export const pokedex = {
         color: "White",
         eggGroups: ["Flying"],
         kind: "Heron",
-        description: ["Its feathers are coated in a fine oil that gathers mist. It can then spread this mist to hide itself before striking.",
-            "Its lance-like beak is designed to skewer prey with surgical precision. It can remain motionless for days waiting for a target."
+        description: ["Mist clings to its oily feathers wherever it goes. People lost in the fog sometimes glimpse its silhouette standing over them, and then nothing at all.",
+            "It can stand perfectly still for three days waiting for prey. Travelers have mistaken it for a statue, right up until it moved."
         ], "signatureMove": null
     },
     decaffin: {
