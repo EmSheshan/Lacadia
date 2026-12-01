@@ -280,7 +280,7 @@ export const pokedex = {
         evos: ["Espressurge"],
         eggGroups: ["Grass", "Mineral"],
         kind: "Coffee Bean",
-        description: ["Decaffin is lethargic, absorbing solar radiation to fuel internal chemical synthesis. Extracts from this Pokemon act as a powerful sedative.",
+        description: ["It spends nearly the whole day asleep. A single drop of the bitter extract from its body can knock a grown person out cold.",
             "It's full of a bitter-tasting extract to deter predators, but humans have found a way to turn this extract into a popular drink instead."
         ], "signatureMove": null
     },
@@ -854,7 +854,7 @@ export const pokedex = {
         eggGroups: ["Flying"],
         kind: "Taser",
         description: ["It flings itself at foes like a living taser. The jolt is huge, but it leaves Battrey too tired to fly home.",
-            "It acts as a living taser, flinging itself at foes to embed its metallic prongs. The discharge leaves it exhausted and vulnerable."
+            "Flocks roost on power lines at dusk. When they all take off at once, every light in town flickers."
         ], "signatureMove": null
     },
     vladibolt: {
@@ -870,7 +870,7 @@ export const pokedex = {
         eggGroups: ["Flying"],
         kind: "Shocker",
         description: ["Its fangs don't drink blood, they drink electricity. Towns near its roost have blackouts every night.",
-            "The chamber on its back contains several chemicals that can react to create natural lightning. Once the chemicals are depleted, Vladibolt can no longer use its electrical powers."
+            "The chamber on its back mixes chemicals into lightning. Once the chemicals run dry, its fangs are just fangs."
         ], "signatureMove": null
     },
     phalankton: {
@@ -1250,8 +1250,8 @@ export const pokedex = {
         formeOrder: ["Tortarma-Solar", "Tortarma-Polar"],
         eggGroups: ["Monster"],
         kind: "Tortoise",
-        description: ["During the day, it takes on an aggressive personality to compete for more resources under the scorching desert sun. Its large shell helps dissipate heat.",
-            "At night, its shell changes so that it can move faster across the desert. It's able to keep warm by staying active, wandering across the cold desert sands."
+        description: ["By day it carries the sun on its back. The desert bakes wherever it walks, and nothing grows where it has rested.",
+            "At night its shell freezes over and shines like the moon. Travelers lost in the dark desert follow its glow to safety."
         ], "signatureMove": null
     },
     tortarmapolar: {
@@ -1270,8 +1270,8 @@ export const pokedex = {
         formeOrder: ["Tortarma-Solar", "Tortarma-Polar"],
         eggGroups: ["Monster"],
         kind: "Tortoise",
-        description: ["During the day, it takes on an aggressive personality to compete for more resources under the scorching desert sun. Its large shell helps dissipate heat.",
-            "At night, its shell changes so that it can move faster across the desert. It's able to keep warm by staying active, wandering across the cold desert sands."
+        description: ["By day it carries the sun on its back. The desert bakes wherever it walks, and nothing grows where it has rested.",
+            "At night its shell freezes over and shines like the moon. Travelers lost in the dark desert follow its glow to safety."
         ], "signatureMove": null
     },
     tortality: {
