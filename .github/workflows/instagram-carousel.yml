@@ -6,11 +6,12 @@ name: Instagram carousel
 
 on:
   schedule:
-    # Aim: 9am Chicago. GitHub schedules in UTC and Chicago shifts an hour with
-    # daylight saving, so run at both 14:07 and 15:07 UTC; the script posts
-    # only once it is 9am or later in Chicago (and two days since the last).
-    # Minute 7, not 0: the top of the hour is GitHub's most delayed slot.
-    - cron: '7 14,15 * * *'
+    # Every hour. GitHub runs scheduled jobs on this repo hours late and drops
+    # most of them, so one or two fixed slots a day can miss entirely. The
+    # script decides: it posts once two days have passed and it is 9am or
+    # later in Chicago (or the post is half a day overdue); otherwise it exits
+    # in a second. Minute 17, not 0: the top of the hour is the most delayed.
+    - cron: '17 * * * *'
   workflow_dispatch:
     inputs:
       dry_run:

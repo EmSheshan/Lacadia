@@ -79,8 +79,9 @@ if (!FORCE && hoursSince < GAP_HOURS) {
 // Post at about 9am Chicago time (the workflow runs at two UTC hours to cover
 // daylight saving; the earlier one is 8am in winter and is skipped here).
 const POST_HOUR = 9, TZ = 'America/Chicago';
+const OVERDUE_HOURS = GAP_HOURS + 12;   // this late, post whatever the hour
 const localHour = Number(new Intl.DateTimeFormat('en-US', { timeZone: TZ, hour: 'numeric', hourCycle: 'h23' }).format(new Date()));
-if (!FORCE && !DRY && localHour < POST_HOUR) {
+if (!FORCE && !DRY && localHour < POST_HOUR && hoursSince < OVERDUE_HOURS) {
     console.log(`not yet: ${localHour}:00 in Chicago, posting from ${POST_HOUR}:00`);
     ghOutput('posted', 'none');
     process.exit(0);
